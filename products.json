@@ -1,0 +1,461 @@
+[
+  {
+    "id": "blushpetalsbouquet",
+    "name": "Blush Petals Bouquet",
+    "price": 799,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Blush Petals Bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "butterflykissrosebouquet",
+    "name": "Butterfly kiss rose bouquet",
+    "price": 1299,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Butterfly kiss rose bouquet.jpg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "chocoluxebouquet",
+    "name": "choco luxe bouquet",
+    "price": 799,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/choco luxe bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "chocolatebouquet",
+    "name": "chocolate bouquet",
+    "price": 699,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/chocolate bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "hairclipbouquet",
+    "name": "hairclip bouquet",
+    "price": 449,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/hairclip bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "kinderlovebouquet",
+    "name": "kinder love bouquet",
+    "price": 1599,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/kinder love bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "lavendergracebouquet",
+    "name": "Lavender Grace Bouquet",
+    "price": 599,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Lavender Grace Bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "loveinframebouquet",
+    "name": "love in frame bouquet",
+    "price": 599,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/love in frame bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "melodybouquet",
+    "name": "Melody bouquet",
+    "price": 199,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Melody bouquet .jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "moonlightpearlbouquet",
+    "name": "moonlight pearl bouquet",
+    "price": 2299,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/moonlight pearl bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "royalredbouquet",
+    "name": "royal red bouquet",
+    "price": 949,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/royal red bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "royalromancechocolatebouquet",
+    "name": "Royal Romance chocolate bouquet",
+    "price": 1699,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Royal Romance chocolate bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "rubygarden",
+    "name": "ruby garden",
+    "price": 1499,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/ruby garden.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "rubyrosebouquet",
+    "name": "Ruby rose bouquet",
+    "price": 499,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/Ruby rose bouquet.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "theloveloop",
+    "name": "the love loop",
+    "price": 399,
+    "category": "Ribbon Rose Bouquets",
+    "folder": "bouquet",
+    "image": "bouquet/the love loop.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "cutelittlepipecleanerflowerpot",
+    "name": "Cute little pipe cleaner flower pot",
+    "price": 250,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Cute little pipe cleaner flower pot.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "flowerpot",
+    "name": "Flower pot",
+    "price": 350,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Flower pot.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "headband",
+    "name": "Headband",
+    "price": 130,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Headband.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "littletulipheaven",
+    "name": "Little tulip heaven",
+    "price": 250,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Little tulip heaven.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "petalglowlamp",
+    "name": "petal glow lamp",
+    "price": 799,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/petal glow lamp.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pinkandwhiteflowers",
+    "name": "Pink and White Flowers",
+    "price": 1500,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Pink and White Flowers.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pinkmajesty",
+    "name": "pink majesty",
+    "price": 799,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/pink majesty.jpg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pinkpot",
+    "name": "pink pot",
+    "price": 199,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/pink pot.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pipecleanerlily",
+    "name": "Pipe cleaner lily",
+    "price": 299,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Pipe cleaner lily.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "purpleflowers",
+    "name": "Purple Flowers",
+    "price": 149,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/Purple Flowers.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "sunshinepot",
+    "name": "sunshine pot",
+    "price": 300,
+    "category": "Pipe Cleaner Flowers",
+    "folder": "pipe cleaner",
+    "image": "pipe cleaner/sunshine pot.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "alphabets",
+    "name": "alphabets",
+    "price": 49,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/alphabets.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "plumeria",
+    "name": "Plumeria",
+    "price": 79,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/Plumeria .jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "cherrykeychain",
+    "name": "cherry Keychain",
+    "price": 49,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/cherry Keychain .jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "christmasdecorations",
+    "name": "Christmas Decorations",
+    "price": 59,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/Christmas Decorations.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "cuteoctopuscharm",
+    "name": "cute octopus charm",
+    "price": 119,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/cute octopus charm.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "evileye",
+    "name": "evileye",
+    "price": 99,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/evileye.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pawcharm",
+    "name": "paw charm",
+    "price": 49,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/paw charm.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "plumeriacharm",
+    "name": "plumeria charm",
+    "price": 99,
+    "category": "Handmade Keychains",
+    "folder": "keychain",
+    "image": "keychain/plumeria charm.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "birthdayinbloom",
+    "name": "Birthday in bloom",
+    "price": 899,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/Birthday in bloom.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "bluepetalblessing",
+    "name": "blue petal blessing",
+    "price": 699,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/blue petal blessing.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pastelbloomwreath",
+    "name": "Pastel bloom wreath",
+    "price": 699,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/Pastel bloom wreath.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pastelbloom",
+    "name": "Pastel bloom",
+    "price": 999,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/Pastel bloom.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "bloomwreath",
+    "name": "bloom wreath",
+    "price": 999,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/bloom wreath .jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pinkflowerwreath",
+    "name": "Pink Flower Wreath",
+    "price": 999,
+    "category": "Decorative Frames",
+    "folder": "frames",
+    "image": "frames/Pink Flower Wreath.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "christmastree1",
+    "name": "christmas tree 1",
+    "price": 499,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/christmas tree 1.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "christmastreewithgoldglitter",
+    "name": "Christmas Tree with Gold Glitter",
+    "price": 499,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/Christmas Tree with Gold Glitter.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "christmastree",
+    "name": "Christmas Tree",
+    "price": 499,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/Christmas Tree.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "purpleandwhitetree",
+    "name": "Purple and White Tree",
+    "price": 499,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/Purple and White Tree.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "smallchristmastree",
+    "name": "Small Christmas Tree",
+    "price": 299,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/Small Christmas Tree.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "christmaswreath",
+    "name": "Christmas Wreath",
+    "price": 999,
+    "category": "Handmade Trees",
+    "folder": "trees",
+    "image": "trees/Christmas Wreath.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "flowercard",
+    "name": "flower card",
+    "price": 199,
+    "category": "Return Gifts",
+    "folder": "return gift",
+    "image": "return gift/flower card.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "pinkandpurpleflowers",
+    "name": "Pink and Purple Flowers",
+    "price": 199,
+    "category": "Return Gifts",
+    "folder": "return gift",
+    "image": "return gift/Pink and Purple Flowers.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "thankyoucard",
+    "name": "Thank You Card",
+    "price": 199,
+    "category": "Return Gifts",
+    "folder": "return gift",
+    "image": "return gift/Thank You Card.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "flowercardholder",
+    "name": "Flower Card Holder",
+    "price": 199,
+    "category": "Return Gifts",
+    "folder": "return gift",
+    "image": "return gift/Flower Card Holder.jpeg",
+    "imageMatch": "filename"
+  },
+  {
+    "id": "giftcard",
+    "name": "giftcard",
+    "price": 249,
+    "category": "Return Gifts",
+    "folder": "return gift",
+    "image": "return gift/giftcard.jpeg",
+    "imageMatch": "filename"
+  }
+]
