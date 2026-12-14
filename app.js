@@ -28,28 +28,13 @@ function openCatalog(category){
 function sortCatalog(){const val=$('#sort-filter').value;let list=($('#category-filter').value?products.filter(p=>p.category===$('#category-filter').value):products).slice();if(val==='low')list.sort((a,b)=>a.price-b.price);if(val==='high')list.sort((a,b)=>b.price-a.price);if(val==='az')list.sort((a,b)=>a.name.localeCompare(b.name));$('#catalog-products').innerHTML=list.map(card).join()||'<p class="no-results">No products listed in this collection yet.</p>'}
 function detail(p){
  const related=products.filter(q=>q.id!==p.id&&(q.category===p.category||(['Ribbon Rose Bouquets','Pipe Cleaner Flowers'].includes(p.category)&&['Decorative Frames','Return Gifts'].includes(q.category))||(['Handmade Keychains','Return Gifts'].includes(p.category)&&['Ribbon Rose Bouquets','Handmade Keychains'].includes(q.category)))).slice(0,3);
- const message=`Hello The Delight Blossoms! I'd like to order or ask about: ${p.name} (${money(p.price)}).`;
+ const photo=p.image?new URL(imgSrc(p.image),window.location.href).href:'';
+ const message=`Hello The Delight Blossoms! I'd like to order: ${p.name} (${money(p.price)}).${photo?`\nProduct photo: ${photo}`:''}`;
  const wa=encodeURIComponent(message);
- $('#modal-content').innerHTML=`<div class="detail-view"><div class="detail-photo">${p.image?`<img src="${imgSrc(p.image)}" alt="${esc(p.name)}">`:'<span class="image-fallback">Photo unavailable</span>'}</div><div class="detail-info"><p class="eyebrow">HANDMADE WITH HEART</p><h2 class="modal-title">${esc(p.name)}</h2><p class="detail-price">${money(p.price)}</p><p class="detail-description">A thoughtful piece from our ${esc(p.category.toLowerCase())} collection, created by The Delight Blossoms. For colour or personalization options, message us and we’ll discuss what can be made for your order.</p><div class="detail-meta"><span>${esc(p.category)}</span><span>Made by hand</span><span>Ask about customization</span></div><p class="review-note">Customer reviews are not yet available.</p><button class="button button-dark" id="share-order" data-product="${esc(p.id)}">Share photo &amp; order <span>↗</span></button><p class="share-hint">On mobile, choose WhatsApp in the share menu and select The Delight Blossoms. On Mac, download the photo below, then attach it in WhatsApp.</p><div class="share-fallback" id="share-fallback"><a class="text-link" href="${imgSrc(p.image||'')}" download="${esc(p.name)}.jpg">Download product photo <span>↓</span></a><a class="text-link" href="https://wa.me/${WA}?text=${wa}" target="_blank" rel="noopener">Open WhatsApp with order details <span>↗</span></a></div>${related.length?`<h4>You may also like</h4><div class="related-grid">${related.map(q=>`<div class="related-item" data-product="${esc(q.id)}">${q.image?`<img loading="lazy" src="${imgSrc(q.image)}" alt="${esc(q.name)}">`:''}<span>${esc(q.name)}</span></div>`).join('')}</div>`:''}</div></div>`;
-}
-async function shareProduct(p){
- const note=$('#share-fallback');
- try{
-  if(p.image&&navigator.share&&navigator.canShare){
-   const response=await fetch(imgSrc(p.image));
-   if(!response.ok)throw new Error('Photo could not be loaded');
-   const blob=await response.blob();
-   const ext=p.image.split('.').pop().toLowerCase();
-   const file=new File([blob],`${p.name}.${ext}`,{type:blob.type||(ext==='png'?'image/png':'image/jpeg')});
-   const payload={files:[file],title:p.name,text:`${p.name} · ${money(p.price)}\n${p.category}\nThe Delight Blossoms · +${WA}`};
-   if(navigator.canShare({files:[file]})){await navigator.share(payload);return;}
-  }
- }catch(error){if(error.name==='AbortError')return;}
- if(note)note.hidden=false;
+ $('#modal-content').innerHTML=`<div class="detail-view"><div class="detail-photo">${p.image?`<img src="${imgSrc(p.image)}" alt="${esc(p.name)}">`:'<span class="image-fallback">Photo unavailable</span>'}</div><div class="detail-info"><p class="eyebrow">HANDMADE WITH HEART</p><h2 class="modal-title">${esc(p.name)}</h2><p class="detail-price">${money(p.price)}</p><p class="detail-description">A thoughtful piece from our ${esc(p.category.toLowerCase())} collection, created by The Delight Blossoms. For colour or personalization options, message us and we’ll discuss what can be made for your order.</p><div class="detail-meta"><span>${esc(p.category)}</span><span>Made by hand</span><span>Ask about customization</span></div><p class="review-note">Customer reviews are not yet available.</p><a class="button button-dark" href="https://wa.me/${WA}?text=${wa}" target="_blank" rel="noopener">Order <span>↗</span></a>${related.length?`<h4>You may also like</h4><div class="related-grid">${related.map(q=>`<div class="related-item" data-product="${esc(q.id)}">${q.image?`<img loading="lazy" src="${imgSrc(q.image)}" alt="${esc(q.name)}">`:''}<span>${esc(q.name)}</span></div>`).join('')}</div>`:''}</div></div>`;
 }
 function closeModal(){const m=$('#catalog-modal');m.classList.remove('open');m.setAttribute('aria-hidden','true');document.body.style.overflow='';}
 document.addEventListener('click',e=>{
- const share=e.target.closest('#share-order');if(share){const p=products.find(x=>x.id===share.dataset.product);if(p)shareProduct(p);return}
  const category=e.target.closest('[data-category]');if(category){e.preventDefault();openCatalog(category.dataset.category);return}
  const prod=e.target.closest('[data-product]');if(prod){const p=products.find(x=>x.id===prod.dataset.product);if(p){detail(p);$('#catalog-modal').classList.add('open');$('#catalog-modal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}return}
  if(e.target.closest('.modal-close'))closeModal();if(e.target===$('#catalog-modal'))closeModal();
